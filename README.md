@@ -1,96 +1,175 @@
-# 👋 Hi, I'm Bernardo Silva
+# Hi, I'm Bernardo Silva 👋
 
-**Software Engineer** from Lamego, Portugal 🇵🇹
+**Software Engineer | Web Lead | React Native & TypeScript Developer**
 
-I'm a Software Engineer with a Bachelor's Degree in Computer Engineering and Telecommunications, currently working at **EUC Inovação Portugal** developing web solutions, collaborating on mobile applications and supporting digital innovation projects.
+Based in Lamego, Portugal 🇵🇹
 
-My main interests include **mobile development**, **Artificial Intelligence**, **cloud technologies** and **modern web applications**.
+I build production-ready mobile and web applications, combining modern frontend development, cloud-backed systems, artificial intelligence integrations, automated testing, and reliable deployment infrastructure.
 
----
-
-## 💼 Current Position
-
-### Software Engineer · EUC Inovação Portugal
-*Since November 2025*
-
-Working on innovation projects involving web, mobile and cloud technologies.
-
-**Main responsibilities:**
-- 🌐 Development and maintenance of institutional websites
-- 📱 Collaboration on React Native mobile applications
-- 🔗 REST API integration
-- ☁️ Cloud services and databases
-- 🐍 Python / Flask support
-- 📢 Digital presence for European innovation projects
+I currently work as a **Software Engineer and Web Lead at EUC Inovação Portugal**, where I develop and maintain production web platforms, manage web infrastructure, and contribute to mobile applications and backend data modeling.
 
 ---
 
-## 🚀 Featured Projects
+## Current Work
 
-### 💊 [VitaStreak](https://play.google.com/store/apps/details?id=com.gestama.vitastreak&hl=en_US)
-AI-powered supplement management application.
+### Software Engineer & Web Lead | EUC Inovação Portugal
 
-**Features:**
-- AI supplement recognition
-- Smart reminders
-- Streak tracking
-- AI routine analysis
-- Local notifications
+Main responsibilities:
 
-### 📦 [My Inventory](https://github.com/gestama04/My-Inventory)
-Smart inventory management application.
+- Building and maintaining institutional web platforms
+- Implementing responsive interfaces and production features
+- Managing domains, DNS, hosting, and SSL/HTTPS certificates
+- Supporting production deployments and technical operations
+- Contributing to React Native mobile applications
+- Supporting REST API integrations and PostgreSQL data modeling
 
-**Features:**
-- AI product recognition
-- QR Code sharing
+---
+
+## Featured Projects
+
+### 💊 VitaStreak
+
+A published mobile application for supplement routine management, available on Google Play.
+
+Key features:
+
+- AI-assisted supplement label recognition
+- Secure authentication and user profiles
+- Smart schedules and local notifications
+- Daily adherence streaks and history
+- AI-assisted routine reviews
+- Supabase PostgreSQL backend
+- Row Level Security and Edge Functions
+- Cloudinary image storage
+
+**Tech Stack:** React Native, Expo SDK 54, TypeScript, Supabase, PostgreSQL, Google Gemini API, Cloudinary
+
+[View on Google Play](https://play.google.com/store/apps/details?id=com.gestama.vitastreak&hl=en_US)
+
+---
+
+### 🧠 MindGuess
+
+A mobile guessing game powered by a custom local probabilistic inference engine.
+
+The engine uses structured data, weighted probability updates, entropy, and information gain to dynamically select questions and identify the public figure the player is thinking of.
+
+Current implementation:
+
+- Local probabilistic inference engine
+- Entropy-based question ranking
+- Weighted candidate probability updates
+- Reproducible near-best question variation
+- Configurable confidence and turn limits
+- Strict Zod schema validation
+- Automated dataset simulations
+- Development diagnostics with reproducible seeds
+- 75 automated tests
+- 100% identification across the current evaluated dataset
+- Functional React Native application built with Expo
+
+**Tech Stack:** React Native, Expo, TypeScript, Node.js, Zod, npm Workspaces
+
+**Status:** Active development
+
+---
+
+### 📦 AI-Powered Inventory Mobile App
+
+An academic capstone project focused on intelligent inventory management.
+
+Key features:
+
+- AI product recognition from images
+- Inventory and stock management
+- Firebase Authentication and Firestore
+- QR Code generation and sharing
 - Inventory statistics
-- PDF / Excel / JSON export
-- Firebase Authentication
-- Cloudinary storage
+- PDF, Excel, and JSON export
+- Cloudinary image storage
+- More than 99% accuracy in the evaluated recognition test set
 
-### 🌐 [Personal Portfolio](https://gestama04.github.io/CURRICULO-DIGITAL)
-Modern portfolio website showcasing my projects, experience and technical skills.
+**Tech Stack:** React Native, Expo, TypeScript, Firebase, Google Gemini API, Cloudinary
 
----
-
-## 🛠️ Technologies
-
-### Languages
-![TypeScript](https://img.shields.io/badge/typescript-%230074c1.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-
-### Mobile
-![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=white)
-
-### Web
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Wix](https://img.shields.io/badge/wix-%23000000.svg?style=for-the-badge&logo=wix&logoColor=white)
-
-### Backend & Cloud
-![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase&logoColor=white)
-
-### AI
-![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+[View Repository](https://github.com/gestama04)
 
 ---
 
-## 🎓 Education
+## Technical Skills
+
+### Mobile & Frontend
+
+- React Native
+- Expo
+- React
+- TypeScript
+- JavaScript
+- HTML5
+- CSS3
+- Bootstrap
+
+### Backend & Data
+
+- Node.js
+- Supabase
+- PostgreSQL
+- Firebase
+- REST APIs
+- Python
+- Flask
+- Zod
+
+### Artificial Intelligence
+
+- Google Gemini API
+- Structured data extraction
+- AI-assisted mobile workflows
+- Probabilistic inference systems
+
+### Testing, Tooling & Infrastructure
+
+- Automated Testing
+- npm Workspaces
+- Git and GitHub
+- Docker
+- DNS and domain management
+- SSL/HTTPS
+- Web hosting
+- Production deployments
+
+---
+
+## Education
 
 **Bachelor's Degree in Computer Engineering and Telecommunications**  
-*2022 – 2025*
+Polytechnic University of Viseu  
+2022 – 2025
 
 ---
 
-## 📫 Contact
+## Certifications
 
-- 🌐 **Portfolio:** [gestama04.github.io/CURRICULO-DIGITAL](https://gestama04.github.io/CURRICULO-DIGITAL)
-- 💼 **LinkedIn:** [eng-bernardo-silva](https://www.linkedin.com/in/eng-bernardo-silva)
-- 📧 **Email:** benigestama@gmail.com
+- EF SET English Certificate, B2
+- 5G and Wireless Technologies
+- Web Servers: IIS, Apache and Nginx
+- Front-End Development with HTML, CSS, JavaScript and Bootstrap
+- Junior Cybersecurity Analyst Career Path
+- Network Technician Career Path
+- Google Impulso IA
+
+---
+
+## Languages
+
+- Portuguese: Native
+- English: B2
+- Spanish: B2
+
+---
+
+## Contact
+
+- **Portfolio:** [gestama04.github.io/CURRICULO-DIGITAL](https://gestama04.github.io/CURRICULO-DIGITAL/)
+- **LinkedIn:** [linkedin.com/in/eng-bernardo-silva](https://www.linkedin.com/in/eng-bernardo-silva)
+- **Google Play:** [VitaStreak](https://play.google.com/store/apps/details?id=com.gestama.vitastreak&hl=en_US)
+- **Email:** benigestama@gmail.com
