@@ -91,7 +91,7 @@ Key features:
 
 **Tech Stack:** React Native, Expo, TypeScript, Firebase, Google Gemini API, Cloudinary
 
-[View Repository](https://github.com/gestama04)
+[View Repository](https://github.com/gestama04/My-Inventory)
 
 ---
 
