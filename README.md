@@ -1,27 +1,26 @@
 # Hi, I'm Bernardo Silva 👋
 
-**Software Engineer | Web Lead | React Native & TypeScript Developer**
+## Software Engineer | React Native, TypeScript & Frontend
 
 Based in Lamego, Portugal 🇵🇹
 
-I build production-ready mobile and web applications, combining modern frontend development, cloud-backed systems, artificial intelligence integrations, automated testing, and reliable deployment infrastructure.
+I build production-ready mobile and web applications with React Native, TypeScript, modern frontend technologies, cloud-backed systems, AI integrations, automated testing, and reliable deployment workflows.
 
-I currently work as a **Software Engineer and Web Lead at EUC Inovação Portugal**, where I develop and maintain production web platforms, manage web infrastructure, and contribute to mobile applications and backend data modeling.
+I currently work as a **Software Engineer at EUC Inovação Portugal**, where I design, build, deploy, and maintain corporate websites, support multilingual production platforms, contribute to React Native applications, and work with REST APIs and PostgreSQL-backed workflows.
 
 ---
 
 ## Current Work
 
-### Software Engineer & Web Lead | EUC Inovação Portugal
+### Software Engineer | EUC Inovação Portugal
 
-Main responsibilities:
-
-- Building and maintaining institutional web platforms
-- Implementing responsive interfaces and production features
-- Managing domains, DNS, hosting, and SSL/HTTPS certificates
-- Supporting production deployments and technical operations
-- Contributing to React Native mobile applications
-- Supporting REST API integrations and PostgreSQL data modeling
+- Designed, built, deployed, and maintained two corporate websites from scratch
+- Supported six multilingual production platforms across European projects
+- Built responsive and accessible interfaces with reusable patterns
+- Managed domains, DNS, hosting, HTTPS/SSL, Apache, cPanel, and cache/CDN operations
+- Contributed to React Native and TypeScript healthcare applications
+- Supported REST API integrations and PostgreSQL-backed workflows
+- Worked with production troubleshooting, SEO, canonical metadata, and hreflang
 
 ---
 
@@ -29,69 +28,52 @@ Main responsibilities:
 
 ### 💊 VitaStreak
 
-A published mobile application for supplement routine management, available on Google Play.
+A published Android application for supplement routine management.
 
-Key features:
+VitaStreak includes secure authentication, flexible schedules, local notifications, bilingual localization, adherence tracking, AI-assisted label extraction, and a native Android home-screen widget.
 
-- AI-assisted supplement label recognition
-- Secure authentication and user profiles
-- Smart schedules and local notifications
-- Daily adherence streaks and history
-- AI-assisted routine reviews
-- Supabase PostgreSQL backend
-- Row Level Security and Edge Functions
-- Cloudinary image storage
+**Tech Stack:** React Native, Expo, TypeScript, Supabase, PostgreSQL, Edge Functions, Row Level Security, Google Gemini API, Cloudinary, EAS, and Google Play Console.
 
-**Tech Stack:** React Native, Expo SDK 54, TypeScript, Supabase, PostgreSQL, Google Gemini API, Cloudinary
+- Reduced manual field entry by over 75% across recorded test cases
+- Authenticated Gemini workflows with server-side API protection
+- Released and maintained through EAS builds and Google Play Console
 
-[View on Google Play](https://play.google.com/store/apps/details?id=com.gestama.vitastreak&hl=en_US)
+[View on Google Play](https://play.google.com/store/apps/details?id=com.gestama.vitastreak&hl=en_US) · [View repository](https://github.com/gestama04/VitaStreak)
 
 ---
 
 ### 🧠 MindGuess
 
-A mobile guessing game powered by a custom local probabilistic inference engine.
+A modular React Native guessing game powered by a local deterministic probabilistic inference engine.
 
-The engine uses structured data, weighted probability updates, entropy, and information gain to dynamically select questions and identify the public figure the player is thinking of.
+The engine uses weighted probability updates, entropy, expected information gain, validated datasets, and reproducible seeded simulations to select useful questions dynamically.
 
-Current implementation:
+**Tech Stack:** React Native, Expo SDK 54, TypeScript, Node.js, Zod, and npm Workspaces.
 
-- Local probabilistic inference engine
-- Entropy-based question ranking
-- Weighted candidate probability updates
-- Reproducible near-best question variation
-- Configurable confidence and turn limits
-- Strict Zod schema validation
-- Automated dataset simulations
-- Development diagnostics with reproducible seeds
 - 75 automated tests
-- 100% identification across the current evaluated dataset
-- Functional React Native application built with Expo
-
-**Tech Stack:** React Native, Expo, TypeScript, Node.js, Zod, npm Workspaces
+- 34/34 correct identifications across 34 validated candidates
+- 55 structured questions
+- Average of 6.97 questions per simulation
+- Runtime validation with Zod
+- Reproducible simulations and development diagnostics
 
 **Status:** Active development
 
+[View repository](https://github.com/gestama04/MindGuess)
+
 ---
 
-### 📦 AI-Powered Inventory Mobile App
+### 📦 My Inventory
 
-An academic capstone project focused on intelligent inventory management.
+A final-year mobile inventory application using AI-assisted product identification and structured field extraction.
 
-Key features:
+**Tech Stack:** React Native, Expo, TypeScript, Firebase Authentication, Cloud Firestore, Cloud Functions, Google Gemini API, Cloudinary, QR codes, and PDF/Excel/JSON workflows.
 
-- AI product recognition from images
-- Inventory and stock management
-- Firebase Authentication and Firestore
-- QR Code generation and sharing
-- Inventory statistics
-- PDF, Excel, and JSON export
-- Cloudinary image storage
-- More than 99% accuracy in the evaluated recognition test set
+- Final grade: **17/20**
+- Over **99% field-level extraction accuracy** across recorded evaluation cases
+- Technical foundation for VitaStreak's AI workflow
 
-**Tech Stack:** React Native, Expo, TypeScript, Firebase, Google Gemini API, Cloudinary
-
-[View Repository](https://github.com/gestama04/My-Inventory)
+[View repository](https://github.com/gestama04/My-Inventory)
 
 ---
 
@@ -100,61 +82,67 @@ Key features:
 ### Mobile & Frontend
 
 - React Native
-- Expo
+- Expo and Expo Router
 - React
 - TypeScript
 - JavaScript
-- HTML5
-- CSS3
+- HTML5 and CSS3
 - Bootstrap
+- Responsive Design
+- Accessibility
+- Figma
 
-### Backend & Data
+### Backend, Data & AI Integrations
 
 - Node.js
-- Supabase
-- PostgreSQL
-- Firebase
 - REST APIs
-- Python
-- Flask
-- Zod
-
-### Artificial Intelligence
-
+- Supabase
+- PostgreSQL and SQL
+- Firebase Authentication
+- Cloud Firestore
+- Cloud Functions
+- Row Level Security
+- Edge Functions
 - Google Gemini API
-- Structured data extraction
-- AI-assisted mobile workflows
-- Probabilistic inference systems
+- Structured Outputs
+- Zod
+- Cloudinary
 
 ### Testing, Tooling & Infrastructure
 
 - Automated Testing
+- Jest
+- Node.js Test Runner
 - npm Workspaces
 - Git and GitHub
 - Docker
+- EAS
+- Google Play Console
+- Linux/Ubuntu
 - DNS and domain management
-- SSL/HTTPS
-- Web hosting
-- Production deployments
+- HTTPS/SSL
+- Apache
+- cPanel
+- SEO and technical deployments
 
 ---
 
 ## Education
 
 **Bachelor's Degree in Computer Engineering and Telecommunications**  
-Polytechnic University of Viseu  
+Polytechnic University of Viseu (ESTGL)  
 2022 – 2025
 
 ---
 
 ## Certifications
 
-- EF SET English Certificate, B2
-- 5G and Wireless Technologies
-- Web Servers: IIS, Apache and Nginx
-- Front-End Development with HTML, CSS, JavaScript and Bootstrap
-- Junior Cybersecurity Analyst Career Path
-- Network Technician Career Path
+- Junior Cybersecurity Analyst — Cisco Networking Academy
+- Network Technician Career Path — Cisco Networking Academy
+- Front-End Development — HTML, CSS, JavaScript & Bootstrap
+- Web Servers — IIS, Apache & Nginx
+- EF SET English Certificate — B2
+- 5G & Wireless Technologies — NAU Platform
 - Google Impulso IA
 
 ---
@@ -163,7 +151,7 @@ Polytechnic University of Viseu
 
 - Portuguese: Native
 - English: B2
-- Spanish: B2
+- Spanish: A2
 
 ---
 
@@ -171,5 +159,6 @@ Polytechnic University of Viseu
 
 - **Portfolio:** [gestama04.github.io/CURRICULO-DIGITAL](https://gestama04.github.io/CURRICULO-DIGITAL/)
 - **LinkedIn:** [linkedin.com/in/eng-bernardo-silva](https://www.linkedin.com/in/eng-bernardo-silva)
+- **GitHub:** [github.com/gestama04](https://github.com/gestama04)
 - **Google Play:** [VitaStreak](https://play.google.com/store/apps/details?id=com.gestama.vitastreak&hl=en_US)
-- **Email:** benigestama@gmail.com
+- **Email:** [benigestama@gmail.com](mailto:benigestama@gmail.com)
