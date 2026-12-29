@@ -1,30 +1,45 @@
 # Hi, I'm Bernardo Silva 👋
 
-## Software Engineer | React Native, TypeScript & Frontend
+## Software Engineer | Full-Stack, React / Next.js, React Native & TypeScript
 
 Based in Lamego, Portugal 🇵🇹
 
-I build production-ready mobile and web applications with React Native, TypeScript, modern frontend technologies, cloud-backed systems, AI integrations, automated testing, and reliable deployment workflows.
+I build production-ready web and mobile applications with TypeScript, React, Next.js, React Native, Node.js, PostgreSQL, Redis, AI-assisted workflows, automated testing, and reliable CI/CD pipelines.
 
-I currently work as a **Software Engineer at EUC Inovação Portugal**, where I design, build, deploy, and maintain corporate websites, support multilingual production platforms, contribute to React Native applications, and work with REST APIs and PostgreSQL-backed workflows.
+I currently work as a **Software Engineer at EUC Inovação Portugal**, contributing to React Native healthcare software, engineering secure REST API integrations, and operating multilingual production web platforms.
 
 ---
 
 ## Current Work
 
 ### Software Engineer | EUC Inovação Portugal
+*Remote · November 2025 – Present*
 
-- Designed, built, deployed, and maintained two corporate websites from scratch
-- Supported six multilingual production platforms across European projects
-- Built responsive and accessible interfaces with reusable patterns
-- Managed domains, DNS, hosting, HTTPS/SSL, Apache, cPanel, and cache/CDN operations
-- Contributed to React Native and TypeScript healthcare applications
-- Supported REST API integrations and PostgreSQL-backed workflows
-- Worked with production troubleshooting, SEO, canonical metadata, and hreflang
+- Contributed to a React Native and TypeScript healthcare application (**IRHIS**) in a distributed team using Git and Jira (Figma-based Profile & Settings screens, persistent dark mode, 2FA fixes, safe-area handling, and multi-step patient onboarding)
+- Engineered secure frontend-to-Azure REST API ingestion for **TwinRehab Lab** (deterministic JSON serialization, Web Crypto SHA-256 hashing, in-memory key handling), exporting 90 synthetic digital twins validated as 180 error-free HL7 FHIR R4 artifacts
+- Built corporate websites from scratch (prototyped in HTML5/CSS3/JS/Bootstrap and delivered in Wix with custom HTML/CSS embeds) while operating 5 multilingual HTML/CSS/JS production platforms (**OPEN STAGE**, **MedEduSynth**, **TwinRehab**, **PondiFarm**, and **Digital Twin Campus**)
+- Managed domains, DNS/CNAME routing to Azure API Management, `.pfx` TLS/SSL certificates, Apache/`.htaccess`, cPanel deployments, cookieless Umami analytics with UTM funnel tracking, Formspree PDF uploads, Stripe test checkouts, and SEO/`hreflang`
 
 ---
 
 ## Featured Projects
+
+### 🎯 Outlier
+
+A bilingual (PT/EN) daily and real-time multiplayer “beat the crowd” web game and installable PWA built as a TypeScript monorepo.
+
+Outlier combines a deterministic matching engine, Bayesian-smoothed rarity scoring, Socket.IO live rooms backed by Redis, and a multi-provider AI fallback judge with a self-learning PostgreSQL cache.
+
+**Tech Stack:** Next.js 15, React 19, TypeScript, Tailwind CSS, Fastify 5, Socket.IO, PostgreSQL (Neon), Drizzle ORM, Redis (Upstash), Zod, Groq & Gemini APIs, Vitest, Playwright, Turborepo, pnpm, GitHub Actions, Vercel, and Render.
+
+- 148 Vitest unit/integration tests + 2 deterministic Playwright E2E suites running in GitHub Actions with PostgreSQL 17 and Redis 7 containers
+- 3-layer hybrid validation pipeline (0 ms deterministic catalog + fuzzy matching, PostgreSQL/Redis cache, and Groq/Gemini structured JSON fallback)
+- Server-authoritative real-time multiplayer rooms with reconnection, collision (`CLASH`) detection, and 60+ synchronized bilingual themes
+- Documented through 5 Architecture Decision Records (ADRs)
+
+[Play Live](https://outlier-lac.vercel.app) · [View repository](https://github.com/gestama04/outlier) · [Architecture ADRs](https://github.com/gestama04/outlier/tree/main/docs/adr)
+
+---
 
 ### 💊 VitaStreak
 
@@ -52,10 +67,8 @@ The engine uses weighted probability updates, entropy, expected information gain
 
 - 75 automated tests
 - 34/34 correct identifications across 34 validated candidates
-- 55 structured questions
-- Average of 6.97 questions per simulation
-- Runtime validation with Zod
-- Reproducible simulations and development diagnostics
+- 55 structured questions and an average of 6.97 questions per simulation
+- Runtime validation with Zod, reproducible simulations, and development diagnostics
 
 **Status:** Active development
 
@@ -79,51 +92,31 @@ A final-year mobile inventory application using AI-assisted product identificati
 
 ## Technical Skills
 
-### Mobile & Frontend
+### Frontend & Mobile
 
-- React Native
-- Expo and Expo Router
-- React
-- TypeScript
-- JavaScript
-- HTML5 and CSS3
-- Bootstrap
-- Responsive Design
-- Accessibility
-- Figma
+- TypeScript & JavaScript
+- React & Next.js (App Router, PWA)
+- React Native, Expo & Expo Router
+- Tailwind CSS, HTML5, CSS3 & Bootstrap
+- Responsive Design, Accessibility & Figma
 
-### Backend, Data & AI Integrations
+### Backend, Real-Time, Data & AI
 
-- Node.js
-- REST APIs
-- Supabase
-- PostgreSQL and SQL
-- Firebase Authentication
-- Cloud Firestore
-- Cloud Functions
-- Row Level Security
-- Edge Functions
-- Google Gemini API
-- Structured Outputs
-- Zod
+- Node.js, Fastify & REST APIs
+- Socket.IO (Real-Time WebSockets)
+- PostgreSQL, Drizzle ORM, SQL & Supabase (RLS, Edge Functions)
+- Redis (Upstash) & Firebase (Auth, Firestore, Cloud Functions)
+- Zod, Structured Outputs & Web Crypto API
+- Groq API & Google Gemini API (server-side AI workflows)
 - Cloudinary
 
 ### Testing, Tooling & Infrastructure
 
-- Automated Testing
-- Jest
-- Node.js Test Runner
-- npm Workspaces
-- Git and GitHub
-- Docker
-- EAS
-- Google Play Console
-- Linux/Ubuntu
-- DNS and domain management
-- HTTPS/SSL
-- Apache
-- cPanel
-- SEO and technical deployments
+- Vitest, Playwright (E2E), Jest & Node.js Test Runner
+- GitHub Actions (CI/CD), Docker & Docker Compose
+- pnpm Workspaces, npm Workspaces & Turborepo
+- Vercel, Render, Neon, Upstash, EAS & Google Play Console
+- Linux/Ubuntu, Azure API Management, DNS, HTTPS/SSL, Apache, cPanel & SEO
 
 ---
 
@@ -160,5 +153,6 @@ Polytechnic University of Viseu (ESTGL)
 - **Portfolio:** [gestama04.github.io/CURRICULO-DIGITAL](https://gestama04.github.io/CURRICULO-DIGITAL/)
 - **LinkedIn:** [linkedin.com/in/eng-bernardo-silva](https://www.linkedin.com/in/eng-bernardo-silva)
 - **GitHub:** [github.com/gestama04](https://github.com/gestama04)
-- **Google Play:** [VitaStreak](https://play.google.com/store/apps/details?id=com.gestama.vitastreak&hl=en_US)
+- **Live Demo (Outlier):** [outlier-lac.vercel.app](https://outlier-lac.vercel.app)
+- **Google Play (VitaStreak):** [VitaStreak](https://play.google.com/store/apps/details?id=com.gestama.vitastreak&hl=en_US)
 - **Email:** [benigestama@gmail.com](mailto:benigestama@gmail.com)
