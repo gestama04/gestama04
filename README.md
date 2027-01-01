@@ -33,9 +33,9 @@ Outlier combines a deterministic matching engine, Bayesian-smoothed rarity scori
 
 **Tech Stack:** Next.js 15, React 19, TypeScript, Tailwind CSS, Fastify 5, Socket.IO, PostgreSQL (Neon), Drizzle ORM, Redis (Upstash), Zod, Groq & Gemini APIs, Vitest, Playwright, Turborepo, pnpm, GitHub Actions, Vercel, and Render.
 
-- 148 Vitest unit/integration tests + 2 deterministic Playwright E2E suites running in GitHub Actions with PostgreSQL 17 and Redis 7 containers
+- 158 Vitest unit/integration tests + 2 deterministic Playwright E2E suites running in GitHub Actions with PostgreSQL 17 and Redis 7 containers
 - 3-layer hybrid validation pipeline (0 ms deterministic catalog + fuzzy matching, PostgreSQL/Redis cache, and Groq/Gemini structured JSON fallback)
-- Server-authoritative real-time multiplayer rooms with reconnection, collision (`CLASH`) detection, and 60+ synchronized bilingual themes
+- Server-authoritative real-time multiplayer rooms with reconnection, collision (`CLASH`) detection, and 100 synchronized bilingual themes
 - Documented through 5 Architecture Decision Records (ADRs)
 
 [Play Live](https://outlier-lac.vercel.app) · [View repository](https://github.com/gestama04/outlier) · [Architecture ADRs](https://github.com/gestama04/outlier/tree/main/docs/adr)
